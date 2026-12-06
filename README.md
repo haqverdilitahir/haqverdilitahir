@@ -35,7 +35,7 @@ My approach is simple: learn the fundamentals, practice in authorized lab enviro
 ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
 
 ### Cybersecurity & Networking Tools
-`Wireshark` · `Wazuh` · `Splunk` · `Sysmon`
+`Wireshark` · `dirsearch` · `nmap`
 
 *Actively expanding my knowledge through practical exercises and security labs.*
 
